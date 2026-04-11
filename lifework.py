@@ -51,6 +51,40 @@ def calculate_business(capital, price):
     return profit
 
 
+  # WEB ENGINE ACTIVATION
+
+def build_web(name):
+    # Use PHP and JS Logic
+    print("Action: Create folder " + name)
+    os.makedirs(name, exist_ok=True)
+    with open(name + "/index.php", "w") as f:
+        f.write("<?php echo 'LiveWork System Online'; ?>")
+    print("Status: Web Folder Ready")
+
+
+  # DESIGN ASSET MANAGER
+
+def process_media(type):
+    # Use Design Logic
+    print("Action: Create Asset Folders")
+    folders = ['logos', 'videos', 'files']
+    for folder in folders:
+        os.makedirs("assets/" + folder, exist_ok=True)
+    print("Status: Design Folders Ready")
+
+
+  # CALCULATION SYSTEM
+
+def calculate_business(capital, price):
+    # Business Logic for Profit
+    profit = price - capital
+    print("Report: Profit is " + str(profit))
+    # Save to file
+    with open("report.txt", "a") as f:
+        f.write("Profit: " + str(profit) + "\n")
+    print("Status: Report Saved")
+
+
   # MAIN COMMAND INTERFACE
 
 def main():
